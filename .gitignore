@@ -1,0 +1,30 @@
+# Ignore everything in this IDE install directory by default
+*
+
+# Keep repo metadata files
+!.gitignore
+!README.md
+!LICENSE
+!pyproject.toml
+
+# Keep project sources/docs
+!src/
+!src/**
+!tools/
+!tools/maixpy_ide_proto/
+!tools/maixpy_ide_proto/**
+!tools/tests/
+!tools/tests/**
+
+# Re-ignore generated artifacts inside kept paths
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.swp
+**/*.swo
+**/*.egg-info/
+**/*.egg-info/**
+.venv/
+venv/
+build/
+dist/

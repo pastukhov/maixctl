@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maixctl"
+version = "0.1.0"
+description = "CLI for MaixPy v1/K210 boards via IDE UART protocol and raw REPL fallback"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Artem Pastukhov" }]
+dependencies = [
+  "pyserial>=3.5",
+]
+keywords = ["maixpy", "k210", "uart", "micropython"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Embedded Systems",
+  "Topic :: System :: Hardware",
+]
+
+[project.scripts]
+maixctl = "maixctl.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
