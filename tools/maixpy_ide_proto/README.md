@@ -12,6 +12,22 @@
 
 ## Установка
 
+Установка как пакет `maixctl` напрямую с GitHub:
+
+```bash
+pip install 'git+https://github.com/pastukhov/maixctl.git'
+# или
+pip install 'git+ssh://git@github.com/pastukhov/maixctl.git'
+```
+
+После установки доступна команда:
+
+```bash
+maixctl --help
+```
+
+Локальный/legacy-вариант (wrapper-скрипт в `tools/` тоже работает):
+
 ```bash
 pip install pyserial
 ```
